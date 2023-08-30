@@ -13,7 +13,7 @@ Adicionalmente, se acordó crear un documento compartido en el cual todos los mi
 
 En relación al manejo de Git, el equipo definió una estructura clara. Las ramas principales serán "main", "develop" y "features", lo que facilitará un flujo de trabajo ordenado y colaborativo.
 
-Planning del Proyecto RestoApp.
+# Planning del Proyecto RestoApp.
 
 Fecha: 29/08/2023
 En la reunión de planificación del proyecto RestoApp llevada a cabo en el dia de la fecha, se discutieron diversos aspectos clave para el éxito continuo de nuestro proyecto de desarrollo de la aplicación RestoApp. El objetivo de esta reunión fue establecer una visión clara de los próximos pasos y definir las tareas prioritarias para el próximo período. Se definieron los objetivos específicos que el equipo se esforzará por lograr en el próximo ciclo de desarrollo. Se acordó la fecha y hora de la próxima reunión de seguimiento, donde se evaluará el progreso realizado y se ajustarán los planes según sea necesario.
