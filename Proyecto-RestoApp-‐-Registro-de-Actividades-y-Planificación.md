@@ -1,0 +1,28 @@
+# Kick off 🏁
+# Reunión Inicial del Equipo - 17/08/2023
+
+Se llevó a cabo la primera reunión del equipo del proyecto RestoApp. Durante este encuentro, se proporcionó un espacio dedicado para presentaciones y el establecimiento de un entendimiento mutuo. Cada miembro compartió sus experiencias anteriores en diversos grupos de trabajo y proyectos, explorando tanto los aspectos positivos como los desafíos que surgieron en dichas situaciones. Tras esta fase, el equipo se unificó en su compromiso de establecer nuevos métodos de colaboración para garantizar el éxito del proyecto. Entre los acuerdos fundamentales alcanzados se destacan:
+
+### Comunicación Continua: 
+Se determinó mantener una línea de comunicación abierta y constante utilizando herramientas como WhatsApp y Google Meet. Las reuniones dailys se llevarán a cabo a través de Google Meet, permitiendo a cada miembro compartir el estado de sus tareas, abordar bloqueos o desafíos, y discutir cualquier aspecto relevante.
+
+### Revisión del Backlog: 
+Se reconoció la importancia de revisar y aclarar los elementos contenidos en el backlog del producto. Además, se acordó descomponer las historias de usuario en tareas más manejables y abordar las preguntas o inquietudes que puedan surgir. El objetivo principal es lograr una planificación precisa y efectiva.
+
+### Plazos y Entregas Parciales: 
+Se estableció la relevancia de fijar plazos realistas y realizar entregas parciales de manera periódica. Estas entregas servirán como puntos de referencia para evaluar el progreso del proyecto y realizar ajustes según sea necesario.
+
+Adicionalmente, se decidió crear un documento compartido que permita a todos los miembros comenzar a redactar Historias de Usuario. Estas historias serán luego trasladadas al tablero Kanban configurado en GitHub.
+
+En relación al manejo de Git, el equipo definió una estructura clara. Las ramas principales serán "main", "develop" y "features", lo que facilitará un flujo de trabajo ordenado y colaborativo.
+
+***
+
+# Planning del Proyecto RestoApp.
+
+## Fecha: 29/08/2023 
+
+En la reunión de planificación del proyecto RestoApp llevada a cabo en el dia de la fecha, se discutieron diversos aspectos clave para el éxito continuo de nuestro proyecto de desarrollo de la aplicación RestoApp. 
+El objetivo de esta reunión fue establecer una visión clara de los próximos pasos y definir las tareas prioritarias para el próximo período. 
+Se definieron los objetivos específicos que el equipo se esforzará por lograr en el próximo ciclo de desarrollo. 
+Se acordó la fecha y hora de la próxima reunión de seguimiento, donde se evaluará el progreso realizado y se ajustarán los planes según sea necesario.
