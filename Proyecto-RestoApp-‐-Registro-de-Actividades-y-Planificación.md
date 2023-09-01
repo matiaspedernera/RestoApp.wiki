@@ -26,3 +26,9 @@ En la reunión de planificación del proyecto RestoApp llevada a cabo en el dia 
 El objetivo de esta reunión fue establecer una visión clara de los próximos pasos y definir las tareas prioritarias para el próximo período. 
 Se definieron los objetivos específicos que el equipo se esforzará por lograr en el próximo ciclo de desarrollo. 
 Se acordó la fecha y hora de la próxima reunión de seguimiento, donde se evaluará el progreso realizado y se ajustarán los planes según sea necesario.
+
+# Daily del Proyecto RestoApp.
+
+## Fecha: 31/08/2023
+
+En la reunión diaria del día de la fecha, nos dividimos tareas y funcionalidades en cara al Sprint 0. Cada integrante aportará un requerimiento funcional y una no funcional que deberá tener la App, para una puesta en común al final del Sprint, donde crearemos US y Tareas que derivarán de las mismas.
