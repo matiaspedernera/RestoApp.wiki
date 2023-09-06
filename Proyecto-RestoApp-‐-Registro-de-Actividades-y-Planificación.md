@@ -32,3 +32,12 @@ Se acordó la fecha y hora de la próxima reunión de seguimiento, donde se eval
 ## Fecha: 31/08/2023
 
 En la reunión diaria del día de la fecha, nos dividimos tareas y funcionalidades en cara al Sprint 0. Cada integrante aportará un requerimiento funcional y una no funcional que deberá tener la App, para una puesta en común al final del Sprint, donde crearemos US y Tareas que derivarán de las mismas.
+
+# Retrospectiva / Review del Proyecto RestoApp.
+
+## Fecha: 05/09/2023
+
+En la reunión retrospectiva del día de la fecha, se realizó una revisión y puesta en común de los requisitos funcionales y no funcionales del proyecto. Se crearon las historias de usuarios y se inició la carga en el tablero del proyecto. Se analizo el resultado del trabajo realizado y se acordó la entrega del sprint 0 de acuerdo al trabajo realizado.
+
+
+
