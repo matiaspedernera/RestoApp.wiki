@@ -37,6 +37,10 @@ En la reunión diaria del día de la fecha, nos dividimos tareas y funcionalidad
 
 En la reunión del día de la fecha, se dividieron las tareas por persona, asignandose cada uno las tareas que realizarán durante el Sprint.
 
+## Fecha 19/09/2023
+
+En la reunión del día de la fecha, participantes del grupo mostraron los avances en el diseño de la aplicación y en el Diagrama de Entidad Relación. Se acordó continuar trabajando cada uno en sus tareas asignadas.
+
 # Retrospectiva / Review del Proyecto RestoApp.
 
 ## Fecha: 05/09/2023
