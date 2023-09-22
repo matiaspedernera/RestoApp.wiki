@@ -43,7 +43,7 @@ En la reunión del día de la fecha, participantes del grupo mostraron los avanc
 
 ## Fecha 21/09/2023
 
-"En la reunión de hoy, los miembros del equipo siguieron compartieron los avances en el diseño de la aplicación con mas detalles. Se acordó mantener el enfoque en las tareas asignadas y continuar el progreso de desarrollo de cara al Sprint 1.
+En la reunión de hoy, los miembros del equipo siguieron compartieron los avances en el diseño de la aplicación con mas detalles. Se acordó mantener el enfoque en las tareas asignadas y continuar el progreso de desarrollo de cara al Sprint 1.
 
 # Retrospectiva / Review del Proyecto RestoApp.
 
