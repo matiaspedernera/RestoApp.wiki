@@ -41,6 +41,10 @@ En la reunión del día de la fecha, se dividieron las tareas por persona, asign
 
 En la reunión del día de la fecha, participantes del grupo mostraron los avances en el diseño de la aplicación y en el Diagrama de Entidad Relación. Se acordó continuar trabajando cada uno en sus tareas asignadas.
 
+## Fecha 21/09/2023
+
+"En la reunión de hoy, los miembros del equipo siguieron compartieron los avances en el diseño de la aplicación con mas detalles. Se acordó mantener el enfoque en las tareas asignadas y continuar el progreso de desarrollo de cara al Sprint 1.
+
 # Retrospectiva / Review del Proyecto RestoApp.
 
 ## Fecha: 05/09/2023
