@@ -27,6 +27,15 @@ El objetivo de esta reunión fue establecer una visión clara de los próximos p
 Se definieron los objetivos específicos que el equipo se esforzará por lograr en el próximo ciclo de desarrollo. 
 Se acordó la fecha y hora de la próxima reunión de seguimiento, donde se evaluará el progreso realizado y se ajustarán los planes según sea necesario.
 
+## Fecha: 03/09/2023 
+
+En la reunión llevada a cabo en el día de la fecha, se trató la organización del trabajo a iniciar con el sprint 2.
+Se estableció las pautas para trabajar en conjunto las US del backlog y el trabajo en el repositorio usando la rama DEVELOP.
+Se hizo un paneo general de las tareas pendientes y se sugiere la revisión de las mismas para asignación.
+
+
+
+
 # Daily del Proyecto RestoApp.
 
 ## Fecha: 31/08/2023
