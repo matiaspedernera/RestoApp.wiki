@@ -58,6 +58,10 @@ En la reunión de hoy, los miembros del equipo siguieron compartieron los avance
 
 En la daily se hablo de los avances con respecto a los diferentes temas como el modelo relacional, diseño, DER, entre otras. Haciendo comentarios sobre las mismas tareas entre los integrantes con el fin de hacer una retroalimentación y seguir optimizando las tareas.
 
+## Fecha 10/10/2023
+
+En la reunión de hoy, cada miembro del equipo compartió los avances en las tareas asignadas para este Sprint. Se acordó abordar un problema que surgió durante el desarrollo de la aplicación y continuar con el progreso en las tareas individuales.
+
 # Retrospectiva / Review del Proyecto RestoApp.
 
 ## Fecha: 05/09/2023
