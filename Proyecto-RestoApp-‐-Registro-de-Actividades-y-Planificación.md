@@ -62,6 +62,10 @@ En la daily se hablo de los avances con respecto a los diferentes temas como el 
 
 En la reunión de hoy, cada miembro del equipo compartió los avances en las tareas asignadas para este Sprint. Se acordó abordar un problema que surgió durante el desarrollo de la aplicación y continuar con el progreso en las tareas individuales.
 
+## Fecha 19/10/2023
+
+El día hoy cada miembro del equipo compartió los avances en las tareas asignadas para este Sprint2. Se abordo también problemas presentados que surgieron durante el desarrollo de las tareas asignadas y se acuerdan lineamientos comunes para continuar con el progreso individual y grupal.
+
 # Retrospectiva / Review del Proyecto RestoApp.
 
 ## Fecha: 05/09/2023
